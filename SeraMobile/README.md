@@ -2,6 +2,10 @@
 
 One dot per day for the year or a goal, as an app with Home Screen and Lock Screen widgets. iOS 17 or later.
 
+<img src="app-preview.png" width="420" alt="The app showing the year and a sample goal"> <img src="preview.png" width="326" alt="Every widget size and style">
+
+Previews are drawn on a Mac with sample goals, so controls look slightly different on iPhone.
+
 ## Run
 
 You need a Mac with Xcode, and an iPhone with Developer Mode on.
